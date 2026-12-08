@@ -1,0 +1,69 @@
+{
+  "slug": "costeo-y-margen-de-ganancia-para-negocio-de-alitas-y-salchipapas-delivery",
+  "title": "Negocio de Salchipapas y Alitas en Perú: Costeo por Combo, Aceite y Comisiones de Delivery",
+  "seoTitle": "Negocio de Salchipapas y Alitas en Perú: Costeo por Combo, Aceite y Comisiones de Delivery | Recetas de Perú",
+  "category": "emprendimiento-y-negocio-gastronomico",
+  "categoryName": "Emprendimiento y Negocio Gastronómico",
+  "date": "2026-12-06T12:00:00.000Z",
+  "updatedAt": "2026-12-06T12:00:00.000Z",
+  "readTime": "8 min",
+  "excerpt": "Calcula el costeo negocio alitas y salchipapas delivery peru: rendimiento de papa canchán vs prefrita, merma de aceite, salsas y comisiones.",
+  "featuredImage": "/images/posts/costeo-y-margen-de-ganancia-para-negocio-de-alitas-y-salchipapas-delivery.webp",
+  "amazonProductFocus": "air-fryer-xxl",
+  "isGenerated2026": true,
+  "layoutVariant": "calculadora-presupuesto",
+  "domSkeleton": "comparison-matrix-first",
+  "schemaType": "HowTo",
+  "badgeLabel": "💼 Negocio & Costos",
+  "focusKeyword": "costeo negocio alitas y salchipapas delivery peru",
+  "keywords": [
+    "costeo negocio alitas y salchipapas delivery peru",
+    "rentabilidad negocio salchipapas peru",
+    "papa prefrita vs papa natural costos",
+    "costo aceite fritura por plato",
+    "margen ganancia alitas bbq acevichadas"
+  ],
+  "keyTakeaways": [
+    "La papa nativa o canchán cuesta menos por kilo crudo, pero tras pelar, cortar y blanquear rinde ~62% y absorbe más aceite que la papa prefrita congelada.",
+    "Un combo de 6 alitas (BBQ, acevichada o maracuyá) con papas fritas tiene un costo directo promedio de S/ 9.80 a S/ 11.50 y permite márgenes brutos superiores al 58% en venta directa.",
+    "El aceite de fritura representa entre S/ 0.70 y S/ 1.10 ocultos por porción; filtrarlo en caliente cada noche duplica su vida útil sin afectar el sabor.",
+    "Si vendes por apps de delivery con comisión del 28%, debes ajustar tu precio en la app o priorizar combos con bebida para proteger la utilidad."
+  ],
+  "toc": [
+    {
+      "id": "papa-fresca-vs-prefrita-en-costos",
+      "label": "Papa Fresca vs. Prefrita Congelada: Números Reales"
+    },
+    {
+      "id": "escandallo-combo-salchipapa-y-alitas",
+      "label": "Costeo Detallado de Salchipapa Clásica y Combo de Alitas"
+    },
+    {
+      "id": "el-costo-invisible-del-aceite-y-salsas",
+      "label": "Aceite de Fritura y Salsas Caseras (Ají Pollero y Tártara)"
+    },
+    {
+      "id": "estrategia-de-precios-para-apps-de-delivery",
+      "label": "Cómo Sobrevivir a las Comisiones de Delivery"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué conviene más en un negocio nocturno: papa fresca o papa prefrita?",
+      "answer": "Si vendes menos de 25 platos por noche y tienes tiempo en la tarde, la papa fresca (Única o Canchán) da mejor sabor artesanal. Si vendes más de 40 platos en hora punta, la prefrita ahorra mano de obra, aceite y tiempo de despacho."
+    },
+    {
+      "question": "¿Cuántas porciones rinde un bidón de 20 litros de aceite vegetal?",
+      "answer": "Con filtrado diario y control de temperatura a 175 °C (sin quemarlo), un bidón de 20 L rinde entre 250 y 320 porciones de papas/alitas antes de necesitar recambio total."
+    },
+    {
+      "question": "¿Qué salsas caseras suben más el ticket promedio?",
+      "answer": "La salsa acevichada, BBQ de maracuyá, ají pollero cremoso y tártara con alcaparras permiten diferenciar tu combo frente a la competencia y cobrar S/ 3.00–S/ 5.00 más."
+    },
+    {
+      "question": "¿Se puede usar freidora de aire comercial para reducir aceite?",
+      "answer": "Para volumen bajo o líneas saludables funciona muy bien en bocaditos como los de nuestra guía de papa rellena en airfryer, aunque para alta rotación nocturna la freidora a gas de 10–15 L sigue siendo más rápida."
+    }
+  ],
+  "content": "<h2 id=\"papa-fresca-vs-prefrita-en-costos\">Papa Fresca vs. Prefrita Congelada: Números Reales</h2>\n<p>Las salchipapas y alitas siguen siendo uno de los negocios nocturnos más rápidos de escalar en Perú, pero muchos locales cierran porque subestiman el gasto en aceite, gas y comisiones. Un buen <strong>costeo negocio alitas y salchipapas delivery peru</strong> empieza decidiendo qué papa usarás en tu freidora:</p>\n\n<div class=\"overflow-x-auto my-6 rounded-xl border border-gray-200\">\n  <table class=\"min-w-full text-left text-sm\">\n    <thead class=\"bg-red-900 text-white\">\n      <tr>\n        <th class=\"px-4 py-3 font-bold\">Factor</th>\n        <th class=\"px-4 py-3 font-bold\">Papa Canchán / Única Fresca</th>\n        <th class=\"px-4 py-3 font-bold\">Papa Prefrita Congelada (9 mm)</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-gray-200 bg-white\">\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Precio compra por kg</td>\n        <td class=\"px-4 py-3\">S/ 2.80 – S/ 3.50</td>\n        <td class=\"px-4 py-3\">S/ 7.50 – S/ 9.00</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Rendimiento neto tras fritura</td>\n        <td class=\"px-4 py-3\">60% – 64% (merma + agua)</td>\n        <td class=\"px-4 py-3\">82% – 85%</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Costo real por porción (220 g frita)</td>\n        <td class=\"px-4 py-3\">S/ 1.20 + mano de obra</td>\n        <td class=\"px-4 py-3\">S/ 2.25 (lista en 3 minutos)</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Desgaste de aceite</td>\n        <td class=\"px-4 py-3\">Mayor (requiere doble fritura)</td>\n        <td class=\"px-4 py-3\">Menor (ya viene sellada)</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2 id=\"escandallo-combo-salchipapa-y-alitas\">Costeo Detallado de Salchipapa Clásica y Combo de Alitas</h2>\n<ul>\n  <li><strong>Salchipapa Clásica (250 g papa frita + 120 g frankfurter + cremas + envase):</strong> Costo total de insumos y empaque entre <strong>S/ 5.40 y S/ 6.50</strong>. Precio sugerido venta directa: S/ 15.00 – S/ 17.00.</li>\n  <li><strong>Combo 6 Alitas (420 g alita cruda cortada + salsa BBQ/acevichada + 180 g papas + táper):</strong> Costo total entre <strong>S/ 10.20 y S/ 11.80</strong>. Precio sugerido venta directa: S/ 25.00 – S/ 28.00.</li>\n</ul>\n\n<h2 id=\"el-costo-invisible-del-aceite-y-salsas\">Aceite de Fritura y Salsas Caseras (Ají Pollero y Tártara)</h2>\n<p>No regales potecitos ilimitados de crema: estandariza envases de 30 ml (1 oz) y cobra los adicionales. Asimismo, si ofreces opciones horneadas o con menos grasa como complemento en tu carta, aplica las técnicas de <a href=\"/fuego-brasa-y-ollas/papa-rellena-peruana-en-freidora-de-aire-airfryer-crocante-por-fuera-y-sin-abrirse-con-solo-1-c/\"><strong>papa rellena crocante en airfryer</strong></a> para ampliar tu público sin gastar más aceite.</p>\n\n<h2 id=\"estrategia-de-precios-para-apps-de-delivery\">Cómo Sobrevivir a las Comisiones de Delivery</h2>\n<p>Si tu combo cuesta S/ 11.00 producirlo y lo vendes en S/ 26.00 por WhatsApp propio, ganas S/ 15.00 brutos. Si lo pones al mismo precio en una app que cobra 28% + IGV (~33% efectivo), te descuentan S/ 8.58 y tu ganancia cae a S/ 6.42. Sube el precio en apps un 20%–25% y entrega siempre un volante con tu WhatsApp dentro de cada bolsa para fidelizar pedidos directos, tal como recomendamos en <a href=\"/menus-y-presupuesto/como-preparar-menu-para-vender-desde-casa-en-peru-costos-rendimiento-y-empaque/\"><strong>cómo preparar menú para vender desde casa en Perú</strong></a>.</p>"
+}

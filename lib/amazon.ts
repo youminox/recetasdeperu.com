@@ -623,10 +623,50 @@ export const CATALOG = {
 // ============================================================================
 
 /**
- * Given any of the 3,978 recipes/guides, 34 categories, or Home (slug, category, title),
+ * Given any of the 3,978+ recipes/guides, categories, or Home (slug, category, title),
  * returns the 3 highest-converting Amazon affiliate products tailored to that exact page.
+ * If preferredProductId is provided and found in CATALOG, it is placed first.
  */
 export function getContextualAmazonProducts(
+  slug: string,
+  category: string,
+  title: string,
+  preferredProductId?: string | null
+): {
+  sectionTitle: string;
+  sectionSubtitle: string;
+  products: [
+    AmazonProductRecommendation,
+    AmazonProductRecommendation,
+    AmazonProductRecommendation,
+  ];
+} {
+  const base = resolveBaseAmazonContext(slug, category, title);
+  if (!preferredProductId) return base;
+
+  const preferred = Object.values(CATALOG).find((p) => p.id === preferredProductId);
+  if (!preferred) return base;
+
+  const others = base.products.filter((p) => p.id !== preferred.id);
+  const fallbackPool = [
+    CATALOG.PRECISION_KITCHEN_SCALE,
+    CATALOG.GLASS_MEAL_PREP_CONTAINERS,
+    CATALOG.WOK_CARBON_STEEL,
+  ];
+  for (const item of fallbackPool) {
+    if (others.length >= 2) break;
+    if (item.id !== preferred.id && !others.some((o) => o.id === item.id)) {
+      others.push(item);
+    }
+  }
+
+  return {
+    ...base,
+    products: [preferred, others[0], others[1]],
+  };
+}
+
+function resolveBaseAmazonContext(
   slug: string,
   category: string,
   title: string
@@ -640,6 +680,85 @@ export function getContextualAmazonProducts(
   ];
 } {
   const s = `${slug.toLowerCase()} ${title.toLowerCase()} ${category.toLowerCase()}`;
+
+  // 0. NEW CLUSTERS CONTEXTUAL ROUTING
+  if (category === "cafe-cacao-y-chocolateria-peruana") {
+    return {
+      sectionTitle: "☕ Equipamiento Recomendado para Café Peruano y Chocolatería",
+      sectionSubtitle:
+        "Extrae cafés de especialidad con precisión de barista y prepara chocolatería artesanal en casa:",
+      products: [
+        CATALOG.PRECISION_KITCHEN_SCALE,
+        CATALOG.MILK_FROTHER_MATCHA,
+        CATALOG.BOROSILICATE_PITCHER_CHICHA,
+      ],
+    };
+  }
+
+  if (category === "emprendimiento-y-negocio-gastronomico") {
+    return {
+      sectionTitle: "📦 Equipos Clave para Emprender en Gastronomía y Dark Kitchens",
+      sectionSubtitle:
+        "Controla tus porciones, conserva lotes de aderezos y acelera tu producción diaria con estos aliados:",
+      products: [
+        CATALOG.PRECISION_KITCHEN_SCALE,
+        CATALOG.VACUUM_FOOD_SEALER,
+        CATALOG.FOOD_PROCESSOR_CHOPPER,
+      ],
+    };
+  }
+
+  if (category === "alimentacion-infantil-blw-y-maternidad") {
+    return {
+      sectionTitle: "👶 Utensilios Seguros Sin BPA para BLW y Alimentación Infantil",
+      sectionSubtitle:
+        "Prepara, porciona y congela alimentos saludables para tu bebé con materiales aptos para uso infantil:",
+      products: [
+        CATALOG.SILICONE_GUMMY_POPSICLE_MOLDS,
+        CATALOG.GLASS_MEAL_PREP_CONTAINERS,
+        CATALOG.FOOD_PROCESSOR_CHOPPER,
+      ],
+    };
+  }
+
+  if (category === "fermentados-encurtidos-y-despensa-artesanal") {
+    return {
+      sectionTitle: "🫙 Equipamiento para Fermentados, Encurtidos y Despensa Casera",
+      sectionSubtitle:
+        "Conserva tus pastas de ají, encurtidos, chicha de jora y deshidratados por meses con total higiene:",
+      products: [
+        CATALOG.VACUUM_FOOD_SEALER,
+        CATALOG.BOROSILICATE_PITCHER_CHICHA,
+        CATALOG.GLASS_MEAL_PREP_CONTAINERS,
+      ],
+    };
+  }
+
+  if (category === "maridaje-vinos-y-cervezas-peruanas") {
+    return {
+      sectionTitle: "🍷 Accesorios para Coctelería de Pisco, Vinos y Servicio en Mesa",
+      sectionSubtitle:
+        "Sirve tus cócteles y bebidas peruanas a la temperatura y presentación ideal en casa:",
+      products: [
+        CATALOG.COCKTAIL_SHAKER_PISCO,
+        CATALOG.BOROSILICATE_PITCHER_CHICHA,
+        CATALOG.INSTANT_MEAT_THERMOMETER,
+      ],
+    };
+  }
+
+  if (category === "equipamiento-y-guias-de-compra") {
+    return {
+      sectionTitle: "🛒 Los Utensilios Más Recomendados para tu Cocina Peruana",
+      sectionSubtitle:
+        "Selección probada para lograr saltados a fuego alto, cremas sedosas y cocciones precisas en casa:",
+      products: [
+        CATALOG.WOK_CARBON_STEEL,
+        CATALOG.HIGH_POWER_BLENDER,
+        CATALOG.DUTCH_OVEN_COCOTTE,
+      ],
+    };
+  }
 
   // 1. FUXION RECIPES & FUNCTIONAL RECIPES (/fuxion/)
   if (category === "fuxion") {

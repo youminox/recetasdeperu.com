@@ -1,0 +1,69 @@
+{
+  "slug": "como-calcular-punto-de-equilibrio-de-un-restaurante-pequeno-en-peru",
+  "title": "Punto de Equilibrio de un Restaurante Pequeño: Cuántos Platos al Día Necesitas Vender para Ganar",
+  "seoTitle": "Punto de Equilibrio de un Restaurante Pequeño: Cuántos Platos al Día Necesitas Vender para Ganar | Recetas de Perú",
+  "category": "emprendimiento-y-negocio-gastronomico",
+  "categoryName": "Emprendimiento y Negocio Gastronómico",
+  "date": "2026-12-06T12:00:00.000Z",
+  "updatedAt": "2026-12-06T12:00:00.000Z",
+  "readTime": "8 min",
+  "excerpt": "Aprende a calcular el punto de equilibrio restaurante pequeno peru: fórmula simple de costos fijos vs margen de contribución y meta diaria de platos.",
+  "featuredImage": "/images/posts/como-calcular-punto-de-equilibrio-de-un-restaurante-pequeno-en-peru.webp",
+  "amazonProductFocus": null,
+  "isGenerated2026": true,
+  "layoutVariant": "calculadora-presupuesto",
+  "domSkeleton": "direct-answer-diagnostic",
+  "schemaType": "BlogPosting",
+  "badgeLabel": "💼 Negocio & Costos",
+  "focusKeyword": "punto de equilibrio restaurante pequeno peru",
+  "keywords": [
+    "punto de equilibrio restaurante pequeno peru",
+    "cuantos platos vender para no perder dinero",
+    "costos fijos restaurante pequeno lima",
+    "margen de contribucion por plato",
+    "finanzas restaurante peruano"
+  ],
+  "keyTakeaways": [
+    "El punto de equilibrio es el número exacto de platos que debes vender al mes para cubrir todos tus gastos fijos y variables sin ganar ni perder.",
+    "La fórmula es: Costos Fijos Mensuales ÷ Margen de Contribución Promedio por Plato (Precio de Venta menos Costo Variable).",
+    "Si tus costos fijos son S/ 12,000 al mes y cada plato deja S/ 14.00 de margen bruto, necesitas vender 858 platos al mes (unos 33 platos diarios en 26 días).",
+    "Aumentar el ticket promedio con bebidas o entradas reduce drásticamente la cantidad de clientes necesarios para alcanzar el equilibrio."
+  ],
+  "toc": [
+    {
+      "id": "formula-punto-de-equilibrio",
+      "label": "La fórmula explicada en soles"
+    },
+    {
+      "id": "ejemplo-real-restaurante-25-mesas",
+      "label": "Ejemplo real de restaurante pequeño en Perú"
+    },
+    {
+      "id": "como-bajar-tu-punto-de-equilibrio",
+      "label": "3 palancas para bajar tu punto de equilibrio"
+    },
+    {
+      "id": "control-diario-de-caja",
+      "label": "Tablero diario para no perder el rumbo"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Mi sueldo como dueño entra dentro de los costos fijos?",
+      "answer": "Sí, absolutamente. Si cocinas o administras el local, debes incluir tu sueldo básico de mercado dentro de los costos fijos; de lo contrario estarás maquillando una pérdida."
+    },
+    {
+      "question": "¿Qué pasa si vendo por Rappi o PedidosYa en el cálculo?",
+      "answer": "La comisión de la app (entre 22 % y 30 % más IGV) y el empaque son costos variables. Por eso el margen de contribución de un pedido por app es menor que en salón, y debes ponderarlo."
+    },
+    {
+      "question": "¿En qué día del mes debería llegar al punto de equilibrio un negocio sano?",
+      "answer": "Idealmente entre el día 18 y el día 22 del mes. Los días restantes serán tu utilidad neta real."
+    },
+    {
+      "question": "¿Sirve esta fórmula para una dark kitchen sin salón?",
+      "answer": "Sí, es idéntica, solo que tu costo fijo de alquiler será mucho menor y tu costo variable de empaque y comisiones será mayor."
+    }
+  ],
+  "content": "<p>Abrir la caja todos los días y ver billetes entrando da una falsa sensación de éxito. Calcular el <strong>punto de equilibrio restaurante pequeno peru</strong> te dice exactamente en qué momento del día o del mes dejas de trabajar para pagar el alquiler y empiezas a ganar dinero para ti.</p>\n\n<h2 id=\"formula-punto-de-equilibrio\">La fórmula explicada sin enredos</h2>\n<p>Solo necesitas tres datos reales de tu operación:</p>\n<ul>\n  <li><strong>Costos Fijos Mensuales (CF):</strong> lo que pagas vendas 1 plato o 1,000 (alquiler, planilla fija, sueldo del dueño, luz/agua/internet base, contador, licencias).</li>\n  <li><strong>Precio de Venta Promedio (PV):</strong> cuánto gasta en promedio cada comensal (sin IGV si estás en régimen general).</li>\n  <li><strong>Costo Variable Unitario (CV):</strong> insumos del plato, guarniciones, empaque y comisión de tarjeta/app.</li>\n</ul>\n<p><strong>Margen de Contribución (MC) = PV - CV</strong><br>\n<strong>Punto de Equilibrio (en platos) = Costos Fijos ÷ Margen de Contribución</strong></p>\n\n<h2 id=\"ejemplo-real-restaurante-25-mesas\">Ejemplo real de un restaurante pequeño (6 a 8 mesas)</h2>\n<p>Supongamos un local de menú criollo y platos a la carta con ticket promedio de S/ 24.00 y un costo variable de insumos/empaque de S/ 9.00 (como referencia de <a href=\"/fuxion/lomo-saltado-con-arroz-y-papas-guia-de-porciones/\"><strong>control de porciones en platos criollos</strong></a>). Cada plato vendido deja <strong>S/ 15.00</strong> de margen de contribución.</p>\n\n<table>\n  <thead>\n    <tr>\n      <th>Rubro de Costo Fijo Mensual</th>\n      <th>Monto mensual (S/)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Alquiler del local + arbitrios</td>\n      <td>S/ 3,800</td>\n    </tr>\n    <tr>\n      <td>Personal (1 cocinero, 1 ayudante, 1 mozo + sueldo dueño)</td>\n      <td>S/ 7,200</td>\n    </tr>\n    <tr>\n      <td>Servicios (luz, agua, gas, internet, POS)</td>\n      <td>S/ 1,150</td>\n    </tr>\n    <tr>\n      <td>Publicidad local y mantenimiento</td>\n      <td>S/ 450</td>\n    </tr>\n    <tr>\n      <td><strong>Total Costos Fijos Mensuales</strong></td>\n      <td><strong>S/ 12,600</strong></td>\n    </tr>\n  </tbody>\n</table>\n\n<p>Aplicando la fórmula: <strong>S/ 12,600 ÷ S/ 15.00 = 840 platos al mes</strong>. Si abres 26 días al mes, necesitas vender <strong>33 platos diarios</strong> solo para quedar en cero. A partir del plato 34 empieza tu ganancia neta.</p>\n\n<h2 id=\"como-bajar-tu-punto-de-equilibrio\">3 palancas para bajar tu punto de equilibrio</h2>\n<ol>\n  <li><strong>Sube el margen de contribución con bebidas:</strong> una jarra de chicha morada o limonada cuesta S/ 2.50 y se vende a S/ 14.00, sumando S/ 11.50 directos al margen por mesa.</li>\n  <li><strong>Controla el gramaje con balanza:</strong> regalar 40 g extra de carne por plato en 840 platos al mes equivale a perder más de 33 kilos de carne al mes.</li>\n  <li><strong>Negocia días de menor flujo:</strong> crea promociones de martes o miércoles para aprovechar la cocina que igual ya está pagada.</li>\n</ol>\n\n<h2 id=\"control-diario-de-caja\">Tablero diario para no perder el rumbo</h2>\n<p>Pega una pizarra en cocina con tu meta diaria de equilibrio (ej. \"Meta piso: 33 platos / Meta utilidad: 50 platos\"). Revisa también nuestra guía de <a href=\"/menus-y-presupuesto/como-preparar-menu-para-vender-desde-casa-en-peru-costos-rendimiento-y-empaque/\"><strong>costos y rendimiento para emprendedores</strong></a> para armar tu Excel semanal.</p>"
+}

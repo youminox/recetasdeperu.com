@@ -132,7 +132,7 @@
   {
     "slug": "fuego-brasa-y-ollas",
     "name": "Caja China, Cilindro y Ollas",
-    "count": 90
+    "count": 110
   },
   {
     "slug": "nutricion-y-dietas-peruanas",
@@ -157,7 +157,7 @@
   {
     "slug": "rescate-culinario-y-tecnicas",
     "name": "Rescate Culinario y Técnicas",
-    "count": 70
+    "count": 90
   },
   {
     "slug": "calendario-festivo-y-banquetes",
@@ -168,5 +168,35 @@
     "slug": "fuxion",
     "name": "Recetas con FuXion",
     "count": 50
+  },
+  {
+    "slug": "equipamiento-y-guias-de-compra",
+    "name": "Equipamiento y Guías de Compra",
+    "count": 45
+  },
+  {
+    "slug": "emprendimiento-y-negocio-gastronomico",
+    "name": "Emprendimiento y Negocio Gastronómico",
+    "count": 30
+  },
+  {
+    "slug": "cafe-cacao-y-chocolateria-peruana",
+    "name": "Café, Cacao y Chocolatería Peruana",
+    "count": 25
+  },
+  {
+    "slug": "maridaje-vinos-y-cervezas-peruanas",
+    "name": "Maridaje, Vinos y Cervezas Peruanas",
+    "count": 20
+  },
+  {
+    "slug": "alimentacion-infantil-blw-y-maternidad",
+    "name": "Alimentación Infantil, BLW y Maternidad",
+    "count": 20
+  },
+  {
+    "slug": "fermentados-encurtidos-y-despensa-artesanal",
+    "name": "Fermentados, Encurtidos y Despensa",
+    "count": 20
   }
 ]

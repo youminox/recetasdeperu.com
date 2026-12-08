@@ -932,7 +932,12 @@ export default async function RecipePage({
   const skeleton = post.domSkeleton || 'story-and-masterclass';
   const fuxionPrimary = getFuxionProduct(post.fuxion?.primaryProduct);
   const fuxionSecondary = getFuxionProduct(post.fuxion?.secondaryProduct);
-  const amazonContext = getContextualAmazonProducts(slug, category, post.title);
+  const amazonContext = getContextualAmazonProducts(
+    slug,
+    category,
+    post.title,
+    (post as any).amazonProductFocus
+  );
   const [contentPart1, contentPart2] = splitContentForInlineAffiliate(post.content || '');
 
   return (

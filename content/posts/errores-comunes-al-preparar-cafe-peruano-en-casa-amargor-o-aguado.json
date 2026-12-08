@@ -1,0 +1,70 @@
+{
+  "slug": "errores-comunes-al-preparar-cafe-peruano-en-casa-amargor-o-aguado",
+  "title": "Por Qué Tu Café Sale Muy Amargo o Aguado: Guía Rápida para Corregir Molienda y Extracción",
+  "seoTitle": "Por Qué Tu Café Sale Muy Amargo o Aguado: Guía Rápida para Corregir Molienda y Extracción | Recetas de Perú",
+  "category": "cafe-cacao-y-chocolateria-peruana",
+  "categoryName": "Café, Cacao y Chocolatería Peruana",
+  "date": "2026-12-06T12:00:00.000Z",
+  "updatedAt": "2026-12-06T12:00:00.000Z",
+  "readTime": "7 min",
+  "excerpt": "Descubre por qué mi café sale amargo o aguado y aprende a diagnosticar subextracción vs. sobreextracción ajustando molienda, agua y tiempos.",
+  "featuredImage": "/images/posts/errores-comunes-al-preparar-cafe-peruano-en-casa-amargor-o-aguado.webp",
+  "amazonProductFocus": null,
+  "isGenerated2026": true,
+  "layoutVariant": "duelo-insumos-rescate",
+  "domSkeleton": "direct-answer-diagnostic",
+  "schemaType": "HowTo",
+  "badgeLabel": "🧪 Técnica & Rescate",
+  "focusKeyword": "por que mi cafe sale amargo o aguado",
+  "keywords": [
+    "por que mi cafe sale amargo o aguado",
+    "subextraccion vs sobreextraccion cafe",
+    "cafe muy acido solucion",
+    "ajustar molienda de cafe",
+    "temperatura del agua cafe",
+    "cafe peruano equilibrado"
+  ],
+  "keyTakeaways": [
+    "En la extracción del café primero se disuelven los ácidos y aromas, luego los azúcares dulces y al final los compuestos amargos y astringentes.",
+    "Un café aguado, salado o desagradablemente ácido está subextraído: necesitas molienda más fina, agua más caliente o mayor tiempo de contacto.",
+    "Un café amargo, seco en boca (astringente) y con sabor a ceniza está sobreextraído: muele más grueso, baja la temperatura del agua o reduce el tiempo.",
+    "Cambia siempre una sola variable a la vez (primero la molienda) para identificar rápido la mejora."
+  ],
+  "toc": [
+    {
+      "id": "ciencia-extraccion-taza",
+      "label": "Cómo Se Extraen los Sabores en tu Taza"
+    },
+    {
+      "id": "diagnostico-sub-vs-sobre",
+      "label": "Diagnóstico: Subextracción vs. Sobreextracción"
+    },
+    {
+      "id": "matriz-soluciones-rapidas",
+      "label": "Matriz de Soluciones Rápidas por Síntoma"
+    },
+    {
+      "id": "regla-de-oro-ajuste",
+      "label": "La Regla de Oro para Calibrar en 2 Intentos"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo distingo la acidez buena de un café de la acidez desagradable?",
+      "answer": "La acidez agradable recuerda a frutas frescas (mandarina, manzana verde, uva) y deja sensación jugosa. La acidez de subextracción es punzante como limón verde o vinagre y desaparece rápido dejando un sabor aguado."
+    },
+    {
+      "question": "¿El agua de caño de Lima puede volver amargo o plano el café?",
+      "answer": "Sí. El agua muy dura (alta en sarro/carbonatos) neutraliza las notas dulces y frutales, dejando una taza pesada y plana. Cambia a agua filtrada o embotellada blanda y notarás la diferencia de inmediato."
+    },
+    {
+      "question": "¿Qué hago si ya compré el café molido y me sale muy amargo?",
+      "answer": "Como no puedes hacer más gruesa la molienda ya molida, baja la temperatura del agua a 86 °C–88 °C, reduce el tiempo de contacto (vierte más rápido) o sube ligeramente la dosis de agua."
+    },
+    {
+      "question": "¿La proporción de café afecta el amargor?",
+      "answer": "Afecta principalmente la intensidad (fuerza), pero si usas muy poco café con mucha agua puedes sobreextraer el grano intentando sacarle sabor, volviéndolo amargo y aguado a la vez."
+    }
+  ],
+  "content": "<p>Comprar un buen lote de altura no garantiza una buena taza si la preparación falla. Cuando te preguntas <strong>por qué mi café sale amargo o aguado</strong>, la respuesta casi siempre está en el equilibrio de extracción: cuánta materia soluble lograste disolver del grano molido.</p>\n\n<h2 id=\"ciencia-extraccion-taza\">Cómo Se Extraen los Sabores en tu Taza</h2>\n<p>Cuando el agua caliente entra en contacto con el café molido, no disuelve todo al mismo tiempo. En los primeros segundos salen los ácidos orgánicos y los aceites aromáticos; en la etapa media se disuelven los azúcares caramelizados que dan dulzor y cuerpo; y al final aparecen los compuestos pesados, amargos y astringentes. El objetivo de todo barista en casa es detener la extracción justo en el punto medio dulce.</p>\n\n<h2 id=\"diagnostico-sub-vs-sobre\">Diagnóstico: Subextracción vs. Sobreextracción</h2>\n<h3>Síntomas de Subextracción (Faltó extraer)</h3>\n<ul>\n  <li>Sabor agrio, punzante o salado que frunce el paladar.</li>\n  <li>Cuerpo ligero, acuoso y final muy corto en boca.</li>\n  <li>En V60 o cafetera gota a gota: el agua pasó demasiado rápido.</li>\n</ul>\n\n<h3>Síntomas de Sobreextracción (Se extrajo de más)</h3>\n<ul>\n  <li>Amargor intenso que tapa cualquier nota frutal o dulce.</li>\n  <li>Astringencia: sensación seca en la lengua, similar a tomar té muy cargado o morder cáscara de nuez.</li>\n  <li>En métodos de filtro: el goteo se atascó y tardó más de 4 minutos.</li>\n</ul>\n\n<h2 id=\"matriz-soluciones-rapidas\">Matriz de Soluciones Rápidas por Síntoma</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Qué Sientes en la Taza</th>\n      <th>Diagnóstico</th>\n      <th>Ajuste Principal (Molienda)</th>\n      <th>Ajuste Secundario (Agua / Tiempo)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Aguado y ácido/salado</td>\n      <td>Subextracción</td>\n      <td>Muele 2 clics MÁS FINO</td>\n      <td>Sube agua a 93 °C o alarga el tiempo 20 s</td>\n    </tr>\n    <tr>\n      <td>Amargo y seco (astringente)</td>\n      <td>Sobreextracción</td>\n      <td>Muele 2 clics MÁS GRUESO</td>\n      <td>Baja agua a 88 °C–90 °C y acorta el tiempo</td>\n    </tr>\n    <tr>\n      <td>Muy fuerte/intenso pero rico</td>\n      <td>Ratio muy concentrado</td>\n      <td>Mantén la molienda</td>\n      <td>Agrega 15–20 ml extra de agua caliente al final</td>\n    </tr>\n    <tr>\n      <td>Plano, sin aroma ni acidez</td>\n      <td>Agua muy dura o café viejo</td>\n      <td>Usa grano recién tostado</td>\n      <td>Cambia a agua filtrada o embotellada blanda</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2 id=\"regla-de-oro-ajuste\">La Regla de Oro para Calibrar en 2 Intentos</h2>\n<p>Nunca cambies temperatura, dosis y molienda al mismo tiempo o no sabrás qué funcionó. Mantén fijo el ratio (por ejemplo 1:15) y el agua a 92 °C, y ajusta únicamente la molienda hasta lograr dulzor. Si quieres conseguir granos frescos de especialidad para practicar estas calibraciones, visita nuestra guía de <a href=\"/cocina-regional-ciudades/mercados-picanterias-y-donde-comer-en-oxapampa-y-villa-rica-guia-gastronomica/\"><strong>mercados y barras de café en Oxapampa y Villa Rica</strong></a> y revisa la sección de <a href=\"/cocina-regional-ciudades/despensa-insumos-y-recetas-de-fogon-en-oxapampa-y-villa-rica-sabor-regional/\"><strong>insumos y despensa regional</strong></a>.</p>"
+}

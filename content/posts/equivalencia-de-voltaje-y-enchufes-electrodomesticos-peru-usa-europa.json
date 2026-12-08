@@ -1,0 +1,69 @@
+{
+  "slug": "equivalencia-de-voltaje-y-enchufes-electrodomesticos-peru-usa-europa",
+  "title": "Voltaje 110V vs. 220V al Comprar Electrodomésticos en Amazon para Perú o España: Guía Técnica",
+  "seoTitle": "Voltaje 110V vs. 220V al Comprar Electrodomésticos en Amazon para Perú o España: Guía Técnica | Recetas de Perú",
+  "category": "equipamiento-y-guias-de-compra",
+  "categoryName": "Equipamiento y Guías de Compra",
+  "date": "2026-12-06T12:00:00.000Z",
+  "updatedAt": "2026-12-06T12:00:00.000Z",
+  "readTime": "7 min",
+  "excerpt": "Evita quemar batidoras y licuadoras: guía de equivalencia voltaje 220v 110v electrodomesticos peru, USA y Europa, frecuencias Hz y transformadores.",
+  "featuredImage": "/images/posts/equivalencia-de-voltaje-y-enchufes-electrodomesticos-peru-usa-europa.webp",
+  "amazonProductFocus": "stand-mixer-planetary",
+  "isGenerated2026": true,
+  "layoutVariant": "calculadora-presupuesto",
+  "domSkeleton": "direct-answer-diagnostic",
+  "schemaType": "HowTo",
+  "badgeLabel": "🛒 Guía de Compra",
+  "focusKeyword": "equivalencia voltaje 220v 110v electrodomesticos peru",
+  "keywords": [
+    "equivalencia voltaje 220v 110v electrodomesticos peru",
+    "comprar batidora kitchenaid amazon usa para peru",
+    "transformador 220v a 110v watts necesarios",
+    "enchufes peru espana estados unidos",
+    "frecuencia 60hz 50hz electrodomesticos"
+  ],
+  "keyTakeaways": [
+    "Perú funciona a 220V / 60 Hz y España/Europa a 230V / 50 Hz, mientras que Estados Unidos y Canadá usan 110–120V / 60 Hz.",
+    "Conectar una batidora planetaria o licuadora americana de 110V directo a un enchufe de Perú (220V) quema el motor o la placa electrónica en 2 segundos.",
+    "Un simple adaptador de clavija NO cambia el voltaje: necesitas un transformador reductor cuya potencia en Watts sea al menos 1.5 veces la del equipo.",
+    "Antes de importar desde Amazon USA, revisa si la etiqueta dice '100–240V' (bivoltaje automático) o compra directamente la versión 220V en Amazon España/Europa."
+  ],
+  "toc": [
+    {
+      "id": "mapa-electrico-peru-usa-europa",
+      "label": "Mapa Eléctrico: Perú vs. Estados Unidos vs. España"
+    },
+    {
+      "id": "como-leer-la-etiqueta-y-calcular-transformador",
+      "label": "Cómo Leer la Etiqueta y Calcular el Transformador Exacto"
+    },
+    {
+      "id": "peligros-en-equipos-con-resistencia-y-motores",
+      "label": "Qué Equipos Nunca Conviene Traer de 110V"
+    },
+    {
+      "id": "consejos-para-peruanos-que-importan-o-viajan",
+      "label": "Alternativas Inteligentes si Compras Fuera"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si compro una batidora KitchenAid en Amazon USA (110V), qué transformador necesito en Lima?",
+      "answer": "Si la batidora consume 325W a 500W, necesitas un transformador reductor de 220V a 110V de al menos 1000W reales (con margen de seguridad para el pico de arranque del motor). Uno de 500W baratos se recalienta o se apaga."
+    },
+    {
+      "question": "¿Un equipo comprado en España (230V / 50 Hz) funciona directo en Perú (220V / 60 Hz)?",
+      "answer": "La mayoría de equipos modernos pequeños (licuadoras, procesadores, cafeteras simples) sí funcionan sin transformador, aunque los relojes internos o motores síncronos antiguos pueden girar ligeramente distinto por la diferencia de 50 Hz a 60 Hz."
+    },
+    {
+      "question": "¿Qué pasa si solo uso un adaptador de patas planas a redondas?",
+      "answer": "El adaptador de S/ 5 solo cambia la forma física del enchufe; sigue entregando 220V. Si el aparato es solo 110V–120V, se quemará al instante."
+    },
+    {
+      "question": "¿Qué electrodomésticos de cocina sí suelen ser bivoltaje (100–240V)?",
+      "answer": "Básculas digitales recargables por USB, termómetros digitales, espumadores USB-C y algunos cargadores de equipos inalámbricos."
+    }
+  ],
+  "content": "<h2 id=\"mapa-electrico-peru-usa-europa\">Mapa Eléctrico: Perú vs. Estados Unidos vs. España</h2>\n<p>Es uno de los accidentes más caros entre amantes de la cocina: aprovechar una oferta de Amazon USA por una batidora planetaria, olla multifunción o licuadora de alta gama, traerla a Lima en maleta o courier y ver humo blanco al enchufarla. Conocer la <strong>equivalencia voltaje 220v 110v electrodomesticos peru</strong> te ahorra cientos de soles antes de hacer clic en comprar.</p>\n\n<div class=\"overflow-x-auto my-6 rounded-xl border border-gray-200\">\n  <table class=\"min-w-full text-left text-sm\">\n    <thead class=\"bg-red-900 text-white\">\n      <tr>\n        <th class=\"px-4 py-3 font-bold\">País / Región</th>\n        <th class=\"px-4 py-3 font-bold\">Voltaje</th>\n        <th class=\"px-4 py-3 font-bold\">Frecuencia</th>\n        <th class=\"px-4 py-3 font-bold\">Tipo de Enchufe</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-gray-200 bg-white\">\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Perú</td>\n        <td class=\"px-4 py-3\">220V</td>\n        <td class=\"px-4 py-3\">60 Hz</td>\n        <td class=\"px-4 py-3\">Tipo A / B / C (híbrido plano-redondo)</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Estados Unidos / Canadá</td>\n        <td class=\"px-4 py-3\">110V – 120V</td>\n        <td class=\"px-4 py-3\">60 Hz</td>\n        <td class=\"px-4 py-3\">Tipo A / B (patas planas)</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">España / Unión Europea</td>\n        <td class=\"px-4 py-3\">230V</td>\n        <td class=\"px-4 py-3\">50 Hz</td>\n        <td class=\"px-4 py-3\">Tipo C / F (Schuko redondo)</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-bold\">Chile / Argentina</td>\n        <td class=\"px-4 py-3\">220V</td>\n        <td class=\"px-4 py-3\">50 Hz</td>\n        <td class=\"px-4 py-3\">Tipo L / I</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2 id=\"como-leer-la-etiqueta-y-calcular-transformador\">Cómo Leer la Etiqueta y Calcular el Transformador Exacto</h2>\n<p>Busca siempre el recuadro <em>INPUT</em> en la ficha técnica o en la base del aparato:</p>\n<ul>\n  <li><strong>Si dice \"100–240V ~ 50/60Hz\":</strong> Es multivoltaje; funciona directo en Perú y Europa solo con adaptador físico de clavija.</li>\n  <li><strong>Si dice \"120V ~ 60Hz\":</strong> Es exclusivo de Norteamérica. Para usarlo en Perú necesitas un <strong>autotransformador de 220V a 110V</strong>. Multiplica los Watts del equipo por 1.5 (o por 2 si tiene motor de alto torque como batidoras o licuadoras).</li>\n</ul>\n\n<h2 id=\"peligros-en-equipos-con-resistencia-y-motores\">Qué Equipos Nunca Conviene Traer de 110V</h2>\n<p>Evita importar de Estados Unidos equipos con resistencias térmicas pesadas como freidoras de aire (1500W–1800W), hervidores, ollas arroceras o máquinas de espresso: requerirían un transformador industrial de 3000W que pesa más de 10 kg y cuesta entre S/ 250 y S/ 400 en Malvinas o Paruro.</p>\n\n<h2 id=\"consejos-para-peruanos-que-importan-o-viajan\">Alternativas Inteligentes si Compras Fuera</h2>\n<p>Si vives en Estados Unidos o Europa armando tu cocina peruana —y ya estás resolviendo equivalencias de ingredientes como en nuestras guías de <a href=\"/peruanos-en-el-mundo/que-queso-usar-para-papa-a-la-huancaina-y-ocopa-en-estados-unidos-espana-y-europa/\"><strong>qué queso usar para huancaína y ocopa en el extranjero</strong></a> o <a href=\"/peruanos-en-el-mundo/donde-comprar-pisco-peruano-en-estados-unidos-espana-y-europa-y-que-cepa-elegir/\"><strong>dónde comprar pisco peruano fuera del país</strong></a>— compra tus electrodomésticos en la tienda local de tu país de residencia actual, o elige versiones europeas de 230V si piensas mudarte pronto de regreso al Perú.</p>"
+}
