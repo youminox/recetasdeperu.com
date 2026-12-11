@@ -1,7 +1,7 @@
 [
   {
     "slug": "top",
-    "name": "TOP",
+    "name": "Variaciones Regionales",
     "count": 441
   },
   {
@@ -22,36 +22,36 @@
   {
     "slug": "arroz",
     "name": "Arroz",
-    "count": 191
+    "count": 83
   },
   {
     "slug": "electrodomesticos",
-    "name": "electrodomésticos",
+    "name": "Electrodomésticos",
     "count": 160
   },
   {
     "slug": "bebidas-refrescantes-y-smoothies",
-    "name": "Bebidas refrescantes y smoothies",
+    "name": "Bebidas Refrescantes y Smoothies",
     "count": 159
   },
   {
     "slug": "condimentos",
-    "name": "condimentos",
-    "count": 159
+    "name": "Condimentos",
+    "count": 158
   },
   {
     "slug": "desayunos-frios",
-    "name": "Desayunos fríos",
+    "name": "Desayunos Fríos",
     "count": 158
   },
   {
     "slug": "snacks-crudos",
-    "name": "Snacks crudos",
+    "name": "Snacks Crudos",
     "count": 144
   },
   {
     "slug": "mejores-platos",
-    "name": "Mejores platos",
+    "name": "Mejores Platos",
     "count": 143
   },
   {
@@ -66,12 +66,12 @@
   },
   {
     "slug": "sincalorias",
-    "name": "sincalorias",
+    "name": "Sin Calorías",
     "count": 76
   },
   {
     "slug": "sanvalentin",
-    "name": "sanvalentin",
+    "name": "San Valentín",
     "count": 68
   },
   {
@@ -81,7 +81,7 @@
   },
   {
     "slug": "restaurantes",
-    "name": "restaurantes",
+    "name": "Restaurantes",
     "count": 50
   },
   {
@@ -91,7 +91,7 @@
   },
   {
     "slug": "chef-reconocidos",
-    "name": "chef reconocidos",
+    "name": "Chefs Reconocidos",
     "count": 30
   },
   {
@@ -101,7 +101,7 @@
   },
   {
     "slug": "sarten",
-    "name": "sarten",
+    "name": "Recetas en Sartén",
     "count": 19
   },
   {

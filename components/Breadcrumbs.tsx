@@ -12,8 +12,8 @@ export default function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
     itemListElement: items.map((item, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      name: item.label,
-      item: item.href ? `https://recetasdeperu.com${item.href}` : undefined,
+      name: (item.label || 'Recetas de Perú').trim(),
+      ...(item.href ? { item: `https://recetasdeperu.com${item.href}` } : {}),
     })),
   };
 

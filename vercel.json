@@ -1,0 +1,1774 @@
+{
+  "redirects": [
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/wp-sitemap-:rest*",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/condimentos/como-conservar-salsa-huancaina-hecha-en-casa",
+      "destination": "/condimentos/cuanto-dura-la-salsa-huancaina-casera-en-la-refrigeradora/",
+      "permanent": true
+    },
+    {
+      "source": "/condimentos/como-conservar-salsa-huancaina-hecha-en-casa/",
+      "destination": "/condimentos/cuanto-dura-la-salsa-huancaina-casera-en-la-refrigeradora/",
+      "permanent": true
+    },
+    {
+      "source": "/condimentos/cuanto-dura-la-aji-de-polleria-casera-en-la-refrigeradora",
+      "destination": "/condimentos/cuanto-dura-el-aji-de-polleria-casero-en-la-refrigeradora/",
+      "permanent": true
+    },
+    {
+      "source": "/condimentos/cuanto-dura-la-aji-de-polleria-casera-en-la-refrigeradora/",
+      "destination": "/condimentos/cuanto-dura-el-aji-de-polleria-casero-en-la-refrigeradora/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-torta-de-algarrobo",
+      "destination": "/platos/receta-de-torta-de-algarrobo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-torta-de-algarrobo/",
+      "destination": "/platos/receta-de-torta-de-algarrobo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-wantan-de-pollo",
+      "destination": "/platos/receta-de-wantan-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-wantan-de-pollo/",
+      "destination": "/platos/receta-de-wantan-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pechuga-de-cuy-al-horno",
+      "destination": "/platos/receta-de-pechuga-de-cuy-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pechuga-de-cuy-al-horno/",
+      "destination": "/platos/receta-de-pechuga-de-cuy-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pisco-sour-de-tamarindo",
+      "destination": "/platos/receta-de-pisco-sour-de-tamarindo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pisco-sour-de-tamarindo/",
+      "destination": "/platos/receta-de-pisco-sour-de-tamarindo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-palta-al-horno",
+      "destination": "/platos/receta-de-palta-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-palta-al-horno/",
+      "destination": "/platos/receta-de-palta-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-menestra-de-frejoles",
+      "destination": "/platos/receta-de-menestra-de-frejoles/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-menestra-de-frejoles/",
+      "destination": "/platos/receta-de-menestra-de-frejoles/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-maki-de-cebiche",
+      "destination": "/platos/receta-de-maki-de-cebiche/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-maki-de-cebiche/",
+      "destination": "/platos/receta-de-maki-de-cebiche/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pulpito-en-salsa-verde",
+      "destination": "/platos/receta-de-pulpito-en-salsa-verde/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pulpito-en-salsa-verde/",
+      "destination": "/platos/receta-de-pulpito-en-salsa-verde/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sanguito-de-chancaca",
+      "destination": "/platos/receta-de-sanguito-de-chancaca/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sanguito-de-chancaca/",
+      "destination": "/platos/receta-de-sanguito-de-chancaca/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-relleno-de-chocho",
+      "destination": "/platos/receta-de-relleno-de-chocho/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-relleno-de-chocho/",
+      "destination": "/platos/receta-de-relleno-de-chocho/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-olluco-con-pollo",
+      "destination": "/platos/receta-de-olluco-con-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-olluco-con-pollo/",
+      "destination": "/platos/receta-de-olluco-con-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sanguche-de-pavo",
+      "destination": "/platos/receta-de-sanguche-de-pavo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sanguche-de-pavo/",
+      "destination": "/platos/receta-de-sanguche-de-pavo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-salpicon-de-cuy",
+      "destination": "/platos/receta-de-salpicon-de-cuy/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-salpicon-de-cuy/",
+      "destination": "/platos/receta-de-salpicon-de-cuy/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-parihuela-de-langosta",
+      "destination": "/platos/receta-de-parihuela-de-langosta/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-parihuela-de-langosta/",
+      "destination": "/platos/receta-de-parihuela-de-langosta/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-quinua-con-camarones",
+      "destination": "/platos/receta-de-quinua-con-camarones/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-quinua-con-camarones/",
+      "destination": "/platos/receta-de-quinua-con-camarones/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sudado-de-cangrejo",
+      "destination": "/platos/receta-de-sudado-de-cangrejo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-sudado-de-cangrejo/",
+      "destination": "/platos/receta-de-sudado-de-cangrejo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-lasana-de-cuy",
+      "destination": "/platos/receta-de-lasana-de-cuy/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-lasana-de-cuy/",
+      "destination": "/platos/receta-de-lasana-de-cuy/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-locro-de-camaron",
+      "destination": "/platos/receta-de-locro-de-camaron/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-locro-de-camaron/",
+      "destination": "/platos/receta-de-locro-de-camaron/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-lasana-de-pollo",
+      "destination": "/platos/receta-de-lasana-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-lasana-de-pollo/",
+      "destination": "/platos/receta-de-lasana-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-cebiche-de-langostinos",
+      "destination": "/platos/receta-de-cebiche-de-langostinos/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-cebiche-de-langostinos/",
+      "destination": "/platos/receta-de-cebiche-de-langostinos/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-asado-de-pollo",
+      "destination": "/platos/receta-de-asado-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-asado-de-pollo/",
+      "destination": "/platos/receta-de-asado-de-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-maracuya-helado",
+      "destination": "/platos/receta-de-maracuya-helado/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-maracuya-helado/",
+      "destination": "/platos/receta-de-maracuya-helado/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pollo-al-mani",
+      "destination": "/platos/receta-de-pollo-al-mani/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pollo-al-mani/",
+      "destination": "/platos/receta-de-pollo-al-mani/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-guiso-de-cabrito",
+      "destination": "/platos/receta-de-guiso-de-cabrito/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-guiso-de-cabrito/",
+      "destination": "/platos/receta-de-guiso-de-cabrito/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-coctel-de-guanabana",
+      "destination": "/platos/receta-de-coctel-de-guanabana/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-coctel-de-guanabana/",
+      "destination": "/platos/receta-de-coctel-de-guanabana/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-cuy-al-horno",
+      "destination": "/platos/receta-de-cuy-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-cuy-al-horno/",
+      "destination": "/platos/receta-de-cuy-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-bondiola-en-salsa",
+      "destination": "/platos/receta-de-bondiola-en-salsa/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-bondiola-en-salsa/",
+      "destination": "/platos/receta-de-bondiola-en-salsa/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-caldo-de-choro",
+      "destination": "/platos/receta-de-caldo-de-choro/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-caldo-de-choro/",
+      "destination": "/platos/receta-de-caldo-de-choro/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-chicharron-de-almejas",
+      "destination": "/platos/receta-de-chicharron-de-almejas/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-chicharron-de-almejas/",
+      "destination": "/platos/receta-de-chicharron-de-almejas/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-choclito-con-queso",
+      "destination": "/platos/receta-de-choclito-con-queso/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-choclito-con-queso/",
+      "destination": "/platos/receta-de-choclito-con-queso/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-fajitas-de-llama",
+      "destination": "/platos/receta-de-fajitas-de-llama/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-fajitas-de-llama/",
+      "destination": "/platos/receta-de-fajitas-de-llama/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-humita-de-lucuma",
+      "destination": "/platos/receta-de-humita-de-lucuma/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-humita-de-lucuma/",
+      "destination": "/platos/receta-de-humita-de-lucuma/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-copa-de-kiwicha",
+      "destination": "/platos/receta-de-copa-de-kiwicha/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-copa-de-kiwicha/",
+      "destination": "/platos/receta-de-copa-de-kiwicha/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-camotillo-dulce",
+      "destination": "/platos/receta-de-camotillo-dulce/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-camotillo-dulce/",
+      "destination": "/platos/receta-de-camotillo-dulce/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-bondiola-al-tamarindo",
+      "destination": "/platos/receta-de-bondiola-al-tamarindo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-bondiola-al-tamarindo/",
+      "destination": "/platos/receta-de-bondiola-al-tamarindo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-chupe-de-quinua",
+      "destination": "/platos/receta-de-chupe-de-quinua/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-chupe-de-quinua/",
+      "destination": "/platos/receta-de-chupe-de-quinua/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-jamon-serrano",
+      "destination": "/platos/receta-de-jamon-serrano/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-jamon-serrano/",
+      "destination": "/platos/receta-de-jamon-serrano/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-mousse-de-aguaje",
+      "destination": "/platos/receta-de-mousse-de-aguaje/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-mousse-de-aguaje/",
+      "destination": "/platos/receta-de-mousse-de-aguaje/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-vainitas-saltadas",
+      "destination": "/platos/receta-de-vainitas-saltadas/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-vainitas-saltadas/",
+      "destination": "/platos/receta-de-vainitas-saltadas/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pate-de-pescado",
+      "destination": "/platos/receta-de-pate-de-pescado/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pate-de-pescado/",
+      "destination": "/platos/receta-de-pate-de-pescado/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pate-de-alcachofa",
+      "destination": "/platos/receta-de-pate-de-alcachofa/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pate-de-alcachofa/",
+      "destination": "/platos/receta-de-pate-de-alcachofa/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-mousse-de-chocolate",
+      "destination": "/platos/receta-de-mousse-de-chocolate/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-mousse-de-chocolate/",
+      "destination": "/platos/receta-de-mousse-de-chocolate/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-estofado-de-conejo",
+      "destination": "/platos/receta-de-estofado-de-conejo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-estofado-de-conejo/",
+      "destination": "/platos/receta-de-estofado-de-conejo/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pescado-en-escabeche",
+      "destination": "/platos/receta-de-pescado-en-escabeche/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pescado-en-escabeche/",
+      "destination": "/platos/receta-de-pescado-en-escabeche/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pan-de-yuca",
+      "destination": "/platos/receta-de-pan-de-yuca/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-pan-de-yuca/",
+      "destination": "/platos/receta-de-pan-de-yuca/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-hamburguesa-de-camote",
+      "destination": "/platos/receta-de-hamburguesa-de-camote/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-hamburguesa-de-camote/",
+      "destination": "/platos/receta-de-hamburguesa-de-camote/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-ensalada-de-cebolla",
+      "destination": "/platos/receta-de-ensalada-de-cebolla/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-ensalada-de-cebolla/",
+      "destination": "/platos/receta-de-ensalada-de-cebolla/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-costillar-al-horno",
+      "destination": "/platos/receta-de-costillar-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/platos/receta-of-costillar-al-horno/",
+      "destination": "/platos/receta-de-costillar-al-horno/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-hecho-en-casa",
+      "destination": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-hecho-en-casa/",
+      "destination": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-influencia-criolla",
+      "destination": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-influencia-criolla/",
+      "destination": "/arroz/el-arroz-como-base-en-la-cocina-ayacuchana-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-hecho-en-casa",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-hecho-en-casa/",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-que-debes-probar",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-que-debes-probar/",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-con-receta-regional",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-con-receta-regional/",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-de-influencia-criolla",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-de-arroz-en-el-legado-afroperuano-de-influencia-criolla/",
+      "destination": "/arroz/platos-de-arroz-en-el-legado-afroperuano-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-hecho-en-casa",
+      "destination": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-hecho-en-casa/",
+      "destination": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-de-influencia-criolla",
+      "destination": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-de-influencia-criolla/",
+      "destination": "/arroz/la-fusion-del-arroz-en-la-comida-nikkei-peruana-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-antano",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-antano/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-paso-a-paso",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-paso-a-paso/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-hecho-en-casa",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-hecho-en-casa/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-con-receta-regional",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-con-receta-regional/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-influencia-criolla",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-influencia-criolla/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-cocineros-historicos",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-de-cocineros-historicos/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-con-ingredientes-locales",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-habas-serranas-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-con-habas-serranas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-con-receta-regional",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-con-receta-regional/",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-al-estilo-tradicional",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-al-estilo-tradicional/",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-cocineros-historicos",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-cocineros-historicos/",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-con-ingredientes-locales",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-alverjitas-y-pollo-guisado-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-con-alverjitas-y-pollo-guisado-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-hecho-en-casa",
+      "destination": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-hecho-en-casa/",
+      "destination": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-de-influencia-criolla",
+      "destination": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-de-influencia-criolla/",
+      "destination": "/arroz/receta-de-arroz-con-pollo-con-cerveza-negra-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-con-receta-regional",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-con-receta-regional/",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-de-pueblos-originarios",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-de-pueblos-originarios/",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-con-ingredientes-locales",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-estilo-ica-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-con-mariscos-estilo-ica-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-al-estilo-tradicional",
+      "destination": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-al-estilo-tradicional/",
+      "destination": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-con-ingredientes-locales",
+      "destination": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-con-ingredientes-locales/",
+      "destination": "/arroz/recetas-con-arroz-de-cocina-tradicional-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz/",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-hecho-en-casa",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-hecho-en-casa/",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-influencia-criolla",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-influencia-criolla/",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-al-estilo-tradicional",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-al-estilo-tradicional/",
+      "destination": "/arroz/cocineros-del-pasado-y-sus-platos-con-arroz-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-pato-en-celebraciones-lambayecanas-con-ingredientes-locales",
+      "destination": "/arroz/el-arroz-con-pato-en-celebraciones-lambayecanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-pato-en-celebraciones-lambayecanas-con-ingredientes-locales/",
+      "destination": "/arroz/el-arroz-con-pato-en-celebraciones-lambayecanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-de-antano",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-de-antano/",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-paso-a-paso",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-paso-a-paso/",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-de-cocineros-historicos",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-de-cocineros-historicos/",
+      "destination": "/arroz/el-arroz-con-leche-y-sus-variaciones-peruanas-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-cecina-amazonica",
+      "destination": "/arroz/arroz-con-cecina-amazonica-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-cecina-amazonica/",
+      "destination": "/arroz/arroz-con-cecina-amazonica-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-cecina-amazonica-de-antano",
+      "destination": "/arroz/arroz-con-cecina-amazonica-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-cecina-amazonica-de-antano/",
+      "destination": "/arroz/arroz-con-cecina-amazonica-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pato-al-estilo-chiclayo-hecho-en-casa",
+      "destination": "/arroz/receta-de-arroz-con-pato-al-estilo-chiclayo-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-con-pato-al-estilo-chiclayo-hecho-en-casa/",
+      "destination": "/arroz/receta-de-arroz-con-pato-al-estilo-chiclayo-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-antano",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-antano/",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-con-receta-regional",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-con-receta-regional/",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-influencia-criolla",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-influencia-criolla/",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-pueblos-originarios",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor-de-pueblos-originarios/",
+      "destination": "/arroz/arroz-con-mariscos-norteno-tradicion-y-sabor/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/historia-del-arroz-zambito-en-lima-con-receta-regional",
+      "destination": "/arroz/historia-del-arroz-zambito-en-lima-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/historia-del-arroz-zambito-en-lima-con-receta-regional/",
+      "destination": "/arroz/historia-del-arroz-zambito-en-lima-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/historia-del-arroz-zambito-en-lima-de-pueblos-originarios",
+      "destination": "/arroz/historia-del-arroz-zambito-en-lima-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/historia-del-arroz-zambito-en-lima-de-pueblos-originarios/",
+      "destination": "/arroz/historia-del-arroz-zambito-en-lima-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-paso-a-paso",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-paso-a-paso/",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-con-receta-regional",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-con-receta-regional/",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-de-influencia-criolla",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-de-influencia-criolla/",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-al-estilo-tradicional",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-pato-al-estilo-antiguo-al-estilo-tradicional/",
+      "destination": "/arroz/arroz-con-pato-al-estilo-antiguo/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-que-debes-probar",
+      "destination": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-que-debes-probar/",
+      "destination": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-pueblos-originarios",
+      "destination": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-pueblos-originarios/",
+      "destination": "/arroz/receta-de-arroz-regional-con-hongos-peruanos-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-trujillana-con-base-de-arroz-de-cocineros-historicos",
+      "destination": "/arroz/gastronomia-trujillana-con-base-de-arroz-con-ingredientes-locales/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-trujillana-con-base-de-arroz-de-cocineros-historicos/",
+      "destination": "/arroz/gastronomia-trujillana-con-base-de-arroz-con-ingredientes-locales/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/como-se-hace-el-arroz-con-pollo-tradicional-peruano-al-estilo-tradicional",
+      "destination": "/arroz/como-se-hace-el-arroz-con-pollo-tradicional-peruano-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/como-se-hace-el-arroz-con-pollo-tradicional-peruano-al-estilo-tradicional/",
+      "destination": "/arroz/como-se-hace-el-arroz-con-pollo-tradicional-peruano-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-con-receta-regional",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-con-receta-regional/",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-que-debes-probar",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-que-debes-probar/",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-al-estilo-tradicional",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-al-estilo-tradicional/",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-de-pueblos-originarios",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-de-pueblos-originarios/",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-con-ingredientes-locales",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-evolucion-del-arroz-con-conchas-negras-con-ingredientes-locales/",
+      "destination": "/arroz/la-evolucion-del-arroz-con-conchas-negras-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-al-estilo-tradicional",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-al-estilo-tradicional/",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-de-pueblos-originarios",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-de-pueblos-originarios/",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-de-cocineros-historicos",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-famosos-en-piura-de-cocineros-historicos/",
+      "destination": "/arroz/platos-con-arroz-famosos-en-piura-con-receta-regional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-con-receta-regional",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-con-receta-regional/",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-de-pueblos-originarios",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-de-pueblos-originarios/",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-de-cocineros-historicos",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-chorizo-regional-de-cocineros-historicos/",
+      "destination": "/arroz/arroz-con-chorizo-regional-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-que-marcaron-generaciones-de-cocineros-historicos",
+      "destination": "/arroz/platos-con-arroz-que-marcaron-generaciones-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-que-marcaron-generaciones-de-cocineros-historicos/",
+      "destination": "/arroz/platos-con-arroz-que-marcaron-generaciones-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-leche-tradicional-de-la-abuela-que-debes-probar",
+      "destination": "/arroz/arroz-con-leche-tradicional-de-la-abuela-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-leche-tradicional-de-la-abuela-que-debes-probar/",
+      "destination": "/arroz/arroz-con-leche-tradicional-de-la-abuela-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-leche-tradicional-de-la-abuela-de-pueblos-originarios",
+      "destination": "/arroz/arroz-con-leche-tradicional-de-la-abuela-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-leche-tradicional-de-la-abuela-de-pueblos-originarios/",
+      "destination": "/arroz/arroz-con-leche-tradicional-de-la-abuela-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-hecho-en-casa",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-hecho-en-casa/",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-cocineros-historicos",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-cocineros-historicos/",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-con-ingredientes-locales",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-con-ingredientes-locales/",
+      "destination": "/arroz/el-rol-del-arroz-en-la-cocina-arequipena-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-influencia-criolla",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-influencia-criolla/",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-pueblos-originarios",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-pueblos-originarios/",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-cocineros-historicos",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos-de-cocineros-historicos/",
+      "destination": "/arroz/platos-con-arroz-de-cocineros-ya-fallecidos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-que-debes-probar",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-que-debes-probar/",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-de-influencia-criolla",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-de-influencia-criolla/",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-al-estilo-tradicional",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-al-estilo-tradicional/",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-de-cocineros-historicos",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-de-cocineros-historicos/",
+      "destination": "/arroz/gastronomia-tacnena-y-sus-platos-con-arroz-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-de-antano",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-de-antano/",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-paso-a-paso",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-paso-a-paso/",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-de-influencia-criolla",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-de-influencia-criolla/",
+      "destination": "/arroz/platos-tipicos-con-arroz-en-la-sierra-del-peru-que-debes-probar/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-hecho-en-casa",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-hecho-en-casa/",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-que-debes-probar",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-que-debes-probar/",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-de-pueblos-originarios",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte-de-pueblos-originarios/",
+      "destination": "/arroz/platos-tipicos-de-arroz-en-fiestas-del-norte/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/como-preparar-arroz-a-la-jardinera-con-verduras-andinas-hecho-en-casa",
+      "destination": "/arroz/como-preparar-arroz-a-la-jardinera-con-verduras-andinas-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/como-preparar-arroz-a-la-jardinera-con-verduras-andinas-hecho-en-casa/",
+      "destination": "/arroz/como-preparar-arroz-a-la-jardinera-con-verduras-andinas-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/comida-peruana-tradicional-con-arroz-que-debes-probar",
+      "destination": "/arroz/comida-peruana-tradicional-con-arroz-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/comida-peruana-tradicional-con-arroz-que-debes-probar/",
+      "destination": "/arroz/comida-peruana-tradicional-con-arroz-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/comida-peruana-tradicional-con-arroz-de-pueblos-originarios",
+      "destination": "/arroz/comida-peruana-tradicional-con-arroz-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/comida-peruana-tradicional-con-arroz-de-pueblos-originarios/",
+      "destination": "/arroz/comida-peruana-tradicional-con-arroz-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-importancia-del-arroz-en-la-gastronomia-costena-de-cocineros-historicos",
+      "destination": "/arroz/la-importancia-del-arroz-en-la-gastronomia-costena-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/la-importancia-del-arroz-en-la-gastronomia-costena-de-cocineros-historicos/",
+      "destination": "/arroz/la-importancia-del-arroz-en-la-gastronomia-costena-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-antano",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-antano/",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-hecho-en-casa",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-hecho-en-casa/",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-influencia-criolla",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-influencia-criolla/",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-cocineros-historicos",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-de-cocineros-historicos/",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-con-ingredientes-locales",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-con-ingredientes-locales/",
+      "destination": "/arroz/el-arroz-chaufa-como-simbolo-de-la-cocina-chifa-al-estilo-tradicional/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-y-aji-amarillo-del-sur-del-peru-que-debes-probar",
+      "destination": "/arroz/platos-con-arroz-y-aji-amarillo-del-sur-del-peru/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-y-aji-amarillo-del-sur-del-peru-que-debes-probar/",
+      "destination": "/arroz/platos-con-arroz-y-aji-amarillo-del-sur-del-peru/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-al-estilo-tradicional",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-al-estilo-tradicional/",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-de-cocineros-historicos",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-de-cocineros-historicos/",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-con-ingredientes-locales",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-con-ingredientes-locales/",
+      "destination": "/arroz/receta-clasica-de-arroz-con-pato-de-lambayeque-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-gallina-en-huacatay-de-cusco-con-ingredientes-locales",
+      "destination": "/arroz/arroz-con-gallina-en-huacatay-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-gallina-en-huacatay-de-cusco-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-con-gallina-en-huacatay-de-cusco-hecho-en-casa/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-y-aji-limo-de-la-selva-con-ingredientes-locales",
+      "destination": "/arroz/platos-con-arroz-y-aji-limo-de-la-selva-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/platos-con-arroz-y-aji-limo-de-la-selva-con-ingredientes-locales/",
+      "destination": "/arroz/platos-con-arroz-y-aji-limo-de-la-selva-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-chaufa-con-chancho-oriental-con-receta-regional",
+      "destination": "/arroz/receta-de-arroz-chaufa-con-chancho-oriental-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/receta-de-arroz-chaufa-con-chancho-oriental-con-receta-regional/",
+      "destination": "/arroz/receta-de-arroz-chaufa-con-chancho-oriental-de-antano/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-de-antano",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-de-antano/",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-que-debes-probar",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-que-debes-probar/",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-con-ingredientes-locales",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-con-mani-al-estilo-limeno-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-con-mani-al-estilo-limeno-de-cocineros-historicos/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas-de-antano",
+      "destination": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas-de-antano/",
+      "destination": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas-paso-a-paso",
+      "destination": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas-paso-a-paso/",
+      "destination": "/arroz/arroz-tapado-con-carne-molida-y-aceitunas/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-al-horno-estilo-huancaino-con-ingredientes-locales",
+      "destination": "/arroz/arroz-al-horno-estilo-huancaino-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-al-horno-estilo-huancaino-con-ingredientes-locales/",
+      "destination": "/arroz/arroz-al-horno-estilo-huancaino-de-pueblos-originarios/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-pueblos-originarios",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-pueblos-originarios/",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-cocineros-historicos",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-cocineros-historicos/",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-con-ingredientes-locales",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-con-ingredientes-locales/",
+      "destination": "/arroz/el-tacu-tacu-historia-de-un-plato-con-arroz-de-influencia-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-al-estilo-tradicional",
+      "destination": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-al-estilo-tradicional/",
+      "destination": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-de-pueblos-originarios",
+      "destination": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-de-pueblos-originarios/",
+      "destination": "/arroz/arroz-en-platos-de-monjas-antiguas-del-peru-paso-a-paso/",
+      "permanent": true
+    },
+    {
+      "source": "/top/adobo-arequipeno-creada-por-:rest*",
+      "destination": "/platos/receta-de-adobo-arequipeno/",
+      "permanent": true
+    },
+    {
+      "source": "/top/aji-de-gallina-creada-por-:rest*",
+      "destination": "/platos/receta-de-aji-de-gallina/",
+      "permanent": true
+    },
+    {
+      "source": "/top/anticuchos-creada-por-:rest*",
+      "destination": "/platos/receta-de-anticuchos-de-corazon/",
+      "permanent": true
+    },
+    {
+      "source": "/top/arroz-chaufa-creada-por-:rest*",
+      "destination": "/platos/receta-de-arroz-chaufa/",
+      "permanent": true
+    },
+    {
+      "source": "/top/arroz-con-leche-creada-por-:rest*",
+      "destination": "/platos/receta-de-arroz-con-leche/",
+      "permanent": true
+    },
+    {
+      "source": "/top/arroz-con-pollo-creada-por-:rest*",
+      "destination": "/platos/receta-de-arroz-con-pollo/",
+      "permanent": true
+    },
+    {
+      "source": "/top/caldo-de-gallina-creada-por-:rest*",
+      "destination": "/platos/receta-de-caldo-de-gallina/",
+      "permanent": true
+    },
+    {
+      "source": "/top/carapulcra-creada-por-:rest*",
+      "destination": "/platos/receta-de-carapulcra/",
+      "permanent": true
+    },
+    {
+      "source": "/top/cau-cau-creada-por-:rest*",
+      "destination": "/platos/receta-de-cau-cau/",
+      "permanent": true
+    },
+    {
+      "source": "/top/causa-limena-creada-por-:rest*",
+      "destination": "/platos/receta-de-causa-limena/",
+      "permanent": true
+    },
+    {
+      "source": "/top/ceviche-creada-por-:rest*",
+      "destination": "/platos/receta-de-ceviche/",
+      "permanent": true
+    },
+    {
+      "source": "/top/chanfainita-creada-por-:rest*",
+      "destination": "/platos/receta-de-chanfainita/",
+      "permanent": true
+    },
+    {
+      "source": "/top/chicharron-de-pescado-creada-por-:rest*",
+      "destination": "/platos/receta-de-chicharron-de-pescado/",
+      "permanent": true
+    },
+    {
+      "source": "/top/chupe-de-camarones-creada-por-:rest*",
+      "destination": "/platos/receta-de-chupe-de-camarones/",
+      "permanent": true
+    },
+    {
+      "source": "/top/escabeche-de-pescado-creada-por-:rest*",
+      "destination": "/platos/receta-de-escabeche-de-pescado/",
+      "permanent": true
+    },
+    {
+      "source": "/top/helado-de-lucuma-creada-por-:rest*",
+      "destination": "/postres/receta-peruana-de-helado-de-lucuma/",
+      "permanent": true
+    },
+    {
+      "source": "/top/juane-creada-por-:rest*",
+      "destination": "/platos/receta-de-juane/",
+      "permanent": true
+    },
+    {
+      "source": "/top/leche-de-tigre-creada-por-:rest*",
+      "destination": "/platos/receta-de-leche-de-tigre/",
+      "permanent": true
+    },
+    {
+      "source": "/top/lomo-saltado-creada-por-:rest*",
+      "destination": "/platos/receta-de-lomo-saltado/",
+      "permanent": true
+    },
+    {
+      "source": "/top/mazamorra-morada-creada-por-:rest*",
+      "destination": "/platos/receta-de-mazamorra-morada/",
+      "permanent": true
+    },
+    {
+      "source": "/top/pachamanca-creada-por-:rest*",
+      "destination": "/platos/receta-de-pachamanca/",
+      "permanent": true
+    },
+    {
+      "source": "/top/pan-con-chicharron-creada-por-:rest*",
+      "destination": "/platos/receta-de-pan-con-chicharron/",
+      "permanent": true
+    },
+    {
+      "source": "/top/papa-a-la-huancaina-creada-por-:rest*",
+      "destination": "/platos/receta-de-papa-a-la-huancaina/",
+      "permanent": true
+    },
+    {
+      "source": "/top/picarones-creada-por-:rest*",
+      "destination": "/platos/receta-de-picarones/",
+      "permanent": true
+    },
+    {
+      "source": "/top/pollo-a-la-brasa-creada-por-:rest*",
+      "destination": "/platos/receta-de-pollo-a-la-brasa/",
+      "permanent": true
+    },
+    {
+      "source": "/top/rocoto-relleno-creada-por-:rest*",
+      "destination": "/platos/receta-de-rocoto-relleno/",
+      "permanent": true
+    },
+    {
+      "source": "/top/sangrecita-creada-por-:rest*",
+      "destination": "/platos/receta-de-sangrecita/",
+      "permanent": true
+    },
+    {
+      "source": "/top/seco-de-cabrito-creada-por-:rest*",
+      "destination": "/platos/receta-de-seco-de-cabrito/",
+      "permanent": true
+    },
+    {
+      "source": "/top/sopa-criolla-creada-por-:rest*",
+      "destination": "/platos/receta-de-sopa-criolla/",
+      "permanent": true
+    },
+    {
+      "source": "/top/sopa-seca-creada-por-:rest*",
+      "destination": "/platos/receta-de-sopa-seca/",
+      "permanent": true
+    },
+    {
+      "source": "/top/sudado-de-pescado-creada-por-:rest*",
+      "destination": "/platos/receta-de-sudado-de-pescado/",
+      "permanent": true
+    },
+    {
+      "source": "/top/suspiro-a-la-limena-creada-por-:rest*",
+      "destination": "/postres/receta-peruana-de-suspiro-a-la-limena/",
+      "permanent": true
+    },
+    {
+      "source": "/top/tacacho-con-cecina-creada-por-:rest*",
+      "destination": "/platos/receta-de-tacacho-con-cecina/",
+      "permanent": true
+    },
+    {
+      "source": "/top/tacu-tacu-creada-por-:rest*",
+      "destination": "/platos/receta-de-tacu-tacu/",
+      "permanent": true
+    },
+    {
+      "source": "/top/tallarin-saltado-creada-por-:rest*",
+      "destination": "/platos/receta-de-tallarin-saltado/",
+      "permanent": true
+    },
+    {
+      "source": "/top/turron-de-dona-pepa-creada-por-:rest*",
+      "destination": "/platos/receta-de-turron-de-dona-pepa/",
+      "permanent": true
+    }
+  ]
+}

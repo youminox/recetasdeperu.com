@@ -1,5 +1,7 @@
 import fs from 'fs';
 import path from 'path';
+import { SLUG_TO_FILE_MAP } from './seo-aliases';
+import { applySeoEnhancements, normalizeCategoryName } from './seo';
 
 export type ArticleLayoutVariant =
   | 'geo-lima-huarique'
@@ -107,6 +109,12 @@ export interface Post {
   slug: string;
   title: string;
   seoTitle?: string;
+  metaDescription?: string;
+  ctaRecipe?: {
+    title: string;
+    href: string;
+    buttonLabel: string;
+  };
   category: string;
   categoryName: string;
   date: string;
@@ -205,10 +213,14 @@ export function getAllPosts(): Post[] {
 }
 
 export function getPostBySlug(slug: string): Post | null {
-  const filePath = path.join(contentDir, 'posts', `${slug}.json`);
+  const fileSlug = SLUG_TO_FILE_MAP[slug] || slug;
+  const filePath = path.join(contentDir, 'posts', `${fileSlug}.json`);
   if (fs.existsSync(filePath)) {
     const fileContents = fs.readFileSync(filePath, 'utf8');
-    return JSON.parse(fileContents);
+    const parsed = JSON.parse(fileContents) as Post;
+    parsed.slug = slug;
+    parsed.categoryName = normalizeCategoryName(parsed.category, parsed.categoryName);
+    return applySeoEnhancements(parsed);
   }
   return null;
 }
@@ -229,19 +241,65 @@ export function getCategories(): Category[] {
   return [];
 }
 
-export function getRelatedPosts(category: string, currentSlug: string, limit: number = 4): Post[] {
-  const categoryPosts = getPostsByCategory(category).filter(post => post.slug !== currentSlug);
-  if (categoryPosts.length <= limit) return categoryPosts;
+const STOPWORDS = new Set([
+  'para', 'como', 'hacer', 'receta', 'peruana', 'peruano', 'peru', 'casa',
+  'paso', 'guia', 'completa', 'con', 'sin', 'por', 'del', 'las', 'los', 'una',
+  'unos', 'unas', 'que', 'mas', 'mejor', 'mejores', 'tradicional', 'casera',
+  'casero', 'facil', 'rapida', 'rapido', 'cuanto', 'dura', 'guardar', 'refrigeradora',
+]);
 
-  // Deterministic rotation based on currentSlug so every post links to a unique subset
+const CORE_RECIPE_CATEGORIES = new Set([
+  'platos',
+  'salsas',
+  'bebidas',
+  'postres',
+  'arroz',
+  'panaderia-regional-y-dulces-de-convento',
+  'rescate-culinario-y-tecnicas',
+]);
+
+export function getRelatedPosts(category: string, currentSlug: string, limit: number = 4): Post[] {
+  const allNonTop = getAllPosts().filter(
+    (post) => post.category !== 'top' && post.slug !== currentSlug
+  );
+  if (allNonTop.length <= limit) return allNonTop;
+
+  const tokens = currentSlug
+    .toLowerCase()
+    .split('-')
+    .filter((t) => t.length > 3 && !STOPWORDS.has(t));
+
+  if (tokens.length > 0) {
+    const scored: { post: Post; score: number }[] = [];
+    for (const post of allNonTop) {
+      let score = 0;
+      const hay = `${post.slug} ${post.title}`.toLowerCase();
+      for (const tok of tokens) {
+        if (hay.includes(tok)) score += 30;
+      }
+      if (score > 0) {
+        if (CORE_RECIPE_CATEGORIES.has(post.category)) score += 8;
+        if (post.category === category) score += 5;
+        scored.push({ post, score });
+      }
+    }
+    if (scored.length >= limit) {
+      scored.sort((a, b) => b.score - a.score);
+      return scored.slice(0, limit).map((s) => s.post);
+    }
+  }
+
+  const categoryPosts = allNonTop.filter((post) => post.category === category);
+  const pool = categoryPosts.length >= limit ? categoryPosts : allNonTop;
+
   let hash = 0;
   for (let i = 0; i < currentSlug.length; i++) {
     hash = (hash * 31 + currentSlug.charCodeAt(i)) >>> 0;
   }
-  const start = hash % categoryPosts.length;
+  const start = hash % pool.length;
   const picked: Post[] = [];
-  for (let i = 0; i < categoryPosts.length && picked.length < limit; i++) {
-    picked.push(categoryPosts[(start + i * 3) % categoryPosts.length]);
+  for (let i = 0; i < pool.length && picked.length < limit; i++) {
+    picked.push(pool[(start + i * 3) % pool.length]);
   }
   return picked;
 }

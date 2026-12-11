@@ -7,6 +7,9 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/_next/'],
     },
-    sitemap: 'https://recetasdeperu.com/sitemap.xml',
+    sitemap: [
+      'https://recetasdeperu.com/sitemap.xml',
+      'https://recetasdeperu.com/image-sitemap.xml',
+    ],
   };
 }

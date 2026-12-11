@@ -8,11 +8,19 @@ import FuxionProductCard from '@/components/FuxionProductCard';
 import AmazonAffiliateBox from '@/components/AmazonAffiliateBox';
 import { getContextualAmazonProducts } from '@/lib/amazon';
 import {
+  getAllPosts,
   getPostBySlug,
   getRelatedPosts,
   getFuxionProduct,
   type Post,
 } from '@/lib/posts';
+import {
+  buildCleanMetaDescription,
+  buildCleanSeoTitle,
+  isInformationalNonRecipe,
+  isNoIndexPost,
+  resolveCanonicalForTopPost,
+} from '@/lib/seo';
 
 function splitContentForInlineAffiliate(htmlContent: string): [string, string | null] {
   const h2Matches = Array.from(htmlContent.matchAll(/<h2[^>]*>/gi));
@@ -48,11 +56,13 @@ export async function generateMetadata({
   const post = getPostBySlug(slug);
   if (!post || post.category !== category) return {};
 
-  const seoTitle = post.seoTitle || `${post.title} | Recetas de Perú`;
-  const desc =
-    post.excerpt?.substring(0, 158) ||
-    `Aprende todo sobre ${post.title}. Guía gastronómica y receta peruana paso a paso.`;
-  const canonicalUrl = `https://recetasdeperu.com/${category}/${slug}/`;
+  const seoTitle = buildCleanSeoTitle(post);
+  const desc = buildCleanMetaDescription(post);
+  const noIndex = isNoIndexPost(post);
+  const canonicalPath = noIndex
+    ? resolveCanonicalForTopPost(slug, getAllPosts()) || `/${category}/${slug}/`
+    : `/${category}/${slug}/`;
+  const canonicalUrl = `https://recetasdeperu.com${canonicalPath}`;
   const imgUrl = post.featuredImage
     ? post.featuredImage.startsWith('/')
       ? `https://recetasdeperu.com${post.featuredImage}`
@@ -63,11 +73,12 @@ export async function generateMetadata({
     title: seoTitle,
     description: desc,
     ...(post.keywords ? { keywords: post.keywords } : {}),
+    ...(noIndex ? { robots: { index: false, follow: true } } : {}),
     alternates: {
-      canonical: `/${category}/${slug}/`,
+      canonical: canonicalPath,
     },
     openGraph: {
-      title: post.title,
+      title: seoTitle,
       description: desc,
       url: canonicalUrl,
       type: 'article',
@@ -79,7 +90,7 @@ export async function generateMetadata({
               url: imgUrl,
               width: 1200,
               height: 630,
-              alt: post.title,
+              alt: `${post.title} — Receta peruana`,
             },
           ]
         : [],
@@ -88,7 +99,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: post.title,
+      title: seoTitle,
       description: desc,
       images: imgUrl ? [imgUrl] : [],
     },
@@ -671,21 +682,6 @@ function sanitizeRecipeIngredients(
     if (cleaned.length >= 10) break;
   }
 
-  const defaults = [
-    '800 g de insumo principal fresco',
-    '2 cebollas rojas picadas en brunoise',
-    '3 dientes de ajo criollo molidos',
-    '3 cdas de pasta de ají amarillo o panca',
-    '1 taza de caldo concentrado casero',
-    '1 atado de hierbas aromáticas frescas',
-    'Sal marina, pimienta y comino al gusto',
-  ];
-
-  for (const d of defaults) {
-    if (cleaned.length >= 6) break;
-    if (!cleaned.includes(d)) cleaned.push(d);
-  }
-
   return cleaned;
 }
 
@@ -768,83 +764,164 @@ function buildDynamicJsonLd(post: Post, category: string, slug: string) {
   const datePublishedIso = normalizeIsoDate(post.date);
   const dateModifiedIso = normalizeIsoDate(post.updatedAt || post.date);
   const videoObject = buildVideoObject(post, datePublishedIso);
-
-  // Legacy posts: complete 100% Google Rich Results Recipe schema
-  if (!post.isGenerated2026) {
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'Recipe',
-      name: post.title,
-      description: post.excerpt || `Receta peruana auténtica de ${post.title}`,
-      image: images,
-      datePublished: datePublishedIso,
-      dateModified: dateModifiedIso,
-      author: authorOrg,
-      publisher: authorOrg,
-      recipeCuisine: 'Peruana',
-      recipeCategory: post.categoryName,
-      prepTime: 'PT20M',
-      cookTime: 'PT30M',
-      totalTime: 'PT50M',
-      recipeYield: '4 porciones',
-      keywords: `${post.title}, ${post.categoryName}, recetas de peru, comida peruana`,
-      nutrition: {
-        '@type': 'NutritionInformation',
-        calories: '360 kcal por porción',
-      },
-      ...(videoObject ? { video: videoObject } : {}),
-      recipeIngredient: sanitizeRecipeIngredients(undefined, post),
-      recipeInstructions: buildLegacyInstructions(post, canonicalUrl, imageUrl),
-      url: canonicalUrl,
-      mainEntityOfPage: canonicalUrl,
-    };
-  }
+  const cleanDescription = buildCleanMetaDescription(post);
+  const informational = isInformationalNonRecipe(post);
 
   const graph: any[] = [];
 
-  if (post.schemaType === 'Recipe' && post.recipeSchemaData) {
-    const r = post.recipeSchemaData;
+  if (informational) {
     graph.push({
-      '@type': 'Recipe',
-      '@id': `${canonicalUrl}#recipe`,
-      name: post.title,
-      description: post.excerpt,
+      '@type': 'BlogPosting',
+      '@id': `${canonicalUrl}#article`,
+      headline: post.title,
+      description: cleanDescription,
       image: images,
       datePublished: datePublishedIso,
       dateModified: dateModifiedIso,
       author: authorOrg,
       publisher: authorOrg,
-      recipeCuisine: 'Peruana',
-      recipeCategory: post.categoryName,
-      prepTime: r.prepTimeISO,
-      cookTime: r.cookTimeISO,
-      totalTime: r.totalTimeISO,
-      recipeYield: r.recipeYield,
-      keywords: (post.keywords || [post.focusKeyword || post.title]).join(', '),
-      nutrition: {
-        '@type': 'NutritionInformation',
-        calories: r.calories,
-      },
       ...(videoObject ? { video: videoObject } : {}),
-      recipeIngredient: sanitizeRecipeIngredients(r.ingredients, post),
-      recipeInstructions: r.instructions.map((step, i) => ({
-        '@type': 'HowToStep',
-        position: i + 1,
-        name: step.name,
-        text: step.text,
-        url: `${canonicalUrl}#paso-${i + 1}`,
-        image: images[i % images.length] || imageUrl,
-      })),
-      url: canonicalUrl,
       mainEntityOfPage: canonicalUrl,
     });
+  } else if (!post.isGenerated2026) {
+    const cleanedIngredients = sanitizeRecipeIngredients(
+      post.recipeSchemaData?.ingredients,
+      post
+    );
+    if (post.recipeSchemaData) {
+      const r = post.recipeSchemaData;
+      graph.push({
+        '@type': 'Recipe',
+        '@id': `${canonicalUrl}#recipe`,
+        name: post.title,
+        description: cleanDescription,
+        image: images,
+        datePublished: datePublishedIso,
+        dateModified: dateModifiedIso,
+        author: authorOrg,
+        publisher: authorOrg,
+        recipeCuisine: 'Peruana',
+        recipeCategory: post.categoryName,
+        prepTime: r.prepTimeISO,
+        cookTime: r.cookTimeISO,
+        totalTime: r.totalTimeISO,
+        recipeYield: r.recipeYield,
+        keywords: `${post.title}, ${post.categoryName}, recetas de peru, comida peruana`,
+        nutrition: {
+          '@type': 'NutritionInformation',
+          calories: r.calories,
+        },
+        ...(videoObject ? { video: videoObject } : {}),
+        recipeIngredient: cleanedIngredients,
+        recipeInstructions: r.instructions.map((step, i) => ({
+          '@type': 'HowToStep',
+          position: i + 1,
+          name: step.name,
+          text: step.text,
+          url: `${canonicalUrl}#paso-${i + 1}`,
+          image: imageUrl,
+        })),
+        url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
+      });
+    } else if (cleanedIngredients.length >= 3) {
+      graph.push({
+        '@type': 'Recipe',
+        '@id': `${canonicalUrl}#recipe`,
+        name: post.title,
+        description: cleanDescription,
+        image: images,
+        datePublished: datePublishedIso,
+        dateModified: dateModifiedIso,
+        author: authorOrg,
+        publisher: authorOrg,
+        recipeCuisine: 'Peruana',
+        recipeCategory: post.categoryName,
+        prepTime: 'PT20M',
+        cookTime: 'PT30M',
+        totalTime: 'PT50M',
+        recipeYield: '4 porciones',
+        keywords: `${post.title}, ${post.categoryName}, recetas de peru, comida peruana`,
+        ...(videoObject ? { video: videoObject } : {}),
+        recipeIngredient: cleanedIngredients,
+        recipeInstructions: buildLegacyInstructions(post, canonicalUrl, imageUrl),
+        url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
+      });
+    } else {
+      graph.push({
+        '@type': 'BlogPosting',
+        '@id': `${canonicalUrl}#article`,
+        headline: post.title,
+        description: cleanDescription,
+        image: images,
+        datePublished: datePublishedIso,
+        dateModified: dateModifiedIso,
+        author: authorOrg,
+        publisher: authorOrg,
+        ...(videoObject ? { video: videoObject } : {}),
+        mainEntityOfPage: canonicalUrl,
+      });
+    }
+  } else if (post.schemaType === 'Recipe' && post.recipeSchemaData) {
+    const r = post.recipeSchemaData;
+    const cleanedIngredients = sanitizeRecipeIngredients(r.ingredients, post);
+    if (cleanedIngredients.length >= 3) {
+      graph.push({
+        '@type': 'Recipe',
+        '@id': `${canonicalUrl}#recipe`,
+        name: post.title,
+        description: cleanDescription,
+        image: images,
+        datePublished: datePublishedIso,
+        dateModified: dateModifiedIso,
+        author: authorOrg,
+        publisher: authorOrg,
+        recipeCuisine: 'Peruana',
+        recipeCategory: post.categoryName,
+        prepTime: r.prepTimeISO,
+        cookTime: r.cookTimeISO,
+        totalTime: r.totalTimeISO,
+        recipeYield: r.recipeYield,
+        keywords: (post.keywords || [post.focusKeyword || post.title]).join(', '),
+        nutrition: {
+          '@type': 'NutritionInformation',
+          calories: r.calories,
+        },
+        ...(videoObject ? { video: videoObject } : {}),
+        recipeIngredient: cleanedIngredients,
+        recipeInstructions: r.instructions.map((step, i) => ({
+          '@type': 'HowToStep',
+          position: i + 1,
+          name: step.name,
+          text: step.text,
+          url: `${canonicalUrl}#paso-${i + 1}`,
+          image: images[i % images.length] || imageUrl,
+        })),
+        url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
+      });
+    } else {
+      graph.push({
+        '@type': 'BlogPosting',
+        '@id': `${canonicalUrl}#article`,
+        headline: post.title,
+        description: cleanDescription,
+        image: images,
+        datePublished: datePublishedIso,
+        dateModified: dateModifiedIso,
+        author: authorOrg,
+        publisher: authorOrg,
+        mainEntityOfPage: canonicalUrl,
+      });
+    }
   } else if (post.schemaType === 'HowTo' && post.recipeSchemaData) {
     const r = post.recipeSchemaData;
     graph.push({
       '@type': 'HowTo',
       '@id': `${canonicalUrl}#howto`,
       name: post.title,
-      description: post.excerpt,
+      description: cleanDescription,
       image: images,
       totalTime: r.totalTimeISO,
       supply: sanitizeRecipeIngredients(r.ingredients, post).map((item) => ({
@@ -865,7 +942,7 @@ function buildDynamicJsonLd(post: Post, category: string, slug: string) {
       '@type': 'BlogPosting',
       '@id': `${canonicalUrl}#article`,
       headline: post.title,
-      description: post.excerpt,
+      description: cleanDescription,
       image: images,
       datePublished: datePublishedIso,
       dateModified: dateModifiedIso,
@@ -886,7 +963,7 @@ function buildDynamicJsonLd(post: Post, category: string, slug: string) {
       '@type': 'BlogPosting',
       '@id': `${canonicalUrl}#article`,
       headline: post.title,
-      description: post.excerpt,
+      description: cleanDescription,
       image: images,
       datePublished: datePublishedIso,
       dateModified: dateModifiedIso,
@@ -930,6 +1007,8 @@ export default async function RecipePage({
   const relatedPosts = getRelatedPosts(category, slug, 4);
   const jsonLd = buildDynamicJsonLd(post, category, slug);
   const skeleton = post.domSkeleton || 'story-and-masterclass';
+  const noIndex = isNoIndexPost(post);
+  const canonicalTopTarget = noIndex ? resolveCanonicalForTopPost(slug, getAllPosts()) : null;
   const fuxionPrimary = getFuxionProduct(post.fuxion?.primaryProduct);
   const fuxionSecondary = getFuxionProduct(post.fuxion?.secondaryProduct);
   const amazonContext = getContextualAmazonProducts(
@@ -952,9 +1031,23 @@ export default async function RecipePage({
         items={[
           { label: 'Inicio', href: '/' },
           { label: post.categoryName, href: `/${category}/` },
-          { label: post.title },
+          { label: post.title, href: `/${category}/${slug}/` },
         ]}
       />
+
+      {canonicalTopTarget && (
+        <aside className="mb-6 rounded-2xl border border-amber-300 bg-amber-50 p-4 flex flex-wrap items-center justify-between gap-3">
+          <p className="text-sm font-medium text-amber-950">
+            ¿Buscas nuestra receta completa y verificada paso a paso de este plato tradicional?
+          </p>
+          <Link
+            href={canonicalTopTarget}
+            className="inline-flex items-center rounded-xl bg-primary-600 px-4 py-2 text-xs font-bold text-white hover:bg-primary-700 transition-colors"
+          >
+            Ir a la Receta Oficial →
+          </Link>
+        </aside>
+      )}
 
       <div className="mb-8 mt-6">
         <div className="flex flex-wrap items-center gap-2.5 mb-4">
@@ -1018,12 +1111,33 @@ export default async function RecipePage({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={post.featuredImage}
-            alt={post.title}
+            alt={`${post.title} — Receta peruana`}
+            width={1200}
+            height={750}
             className="w-full h-auto object-cover max-h-[500px]"
             fetchPriority="high"
             decoding="async"
           />
         </div>
+      )}
+
+      {post.ctaRecipe && (
+        <aside className="my-6 rounded-2xl border-2 border-primary-600/20 bg-gradient-to-r from-red-50 via-amber-50/60 to-white p-5 shadow-sm flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-primary-700 block">
+              Receta Relacionada Paso a Paso
+            </span>
+            <p className="mt-1 text-base font-bold text-gray-900">
+              {post.ctaRecipe.title}
+            </p>
+          </div>
+          <Link
+            href={post.ctaRecipe.href}
+            className="inline-flex items-center rounded-xl bg-primary-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-primary-700 transition-colors shadow-sm"
+          >
+            {post.ctaRecipe.buttonLabel}
+          </Link>
+        </aside>
       )}
 
       {/* Módulo interactivo superior según las 8 variantes */}
@@ -1136,21 +1250,6 @@ export default async function RecipePage({
           </div>
         </section>
       )}
-
-      {/* AdSense Placement with reserved height to prevent CLS */}
-      <div className="my-8 flex flex-col items-center bg-gray-50 py-4 border border-gray-100 rounded-xl min-h-[280px]">
-        <p className="text-xs text-gray-400 mb-2 text-center w-full block">
-          Publicidad
-        </p>
-        <ins
-          className="adsbygoogle"
-          style={{ display: 'block', textAlign: 'center' } as React.CSSProperties}
-          data-ad-layout="in-article"
-          data-ad-format="fluid"
-          data-ad-client="ca-pub-1070738569472471"
-          data-ad-slot="1234567890"
-        ></ins>
-      </div>
 
       {/* Related Recipes */}
       {relatedPosts.length > 0 && (

@@ -106,11 +106,57 @@ const getCategoryEmoji = (slug: string) => {
 };
 
 export default function Home() {
-  const posts = getAllPosts();
-  const categories = getCategories();
+  const allPosts = getAllPosts();
+  const posts = allPosts.filter((p) => p.category !== "top");
+  const categories = getCategories().filter((c) => c.slug !== "top");
 
-  const featuredPosts = posts.slice(0, 6);
-  const popularPosts = posts.slice(10, 18);
+  const postBySlug = new Map(posts.map((p) => [p.slug, p]));
+  const pickCurated = (slugs: string[], count: number, fallbackStart: number) => {
+    const picked = slugs
+      .map((s) => postBySlug.get(s))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p));
+    const seen = new Set(picked.map((p) => p.slug));
+    for (const p of posts.slice(fallbackStart)) {
+      if (picked.length >= count) break;
+      if (!seen.has(p.slug)) {
+        seen.add(p.slug);
+        picked.push(p);
+      }
+    }
+    return picked.slice(0, count);
+  };
+
+  const featuredPosts = pickCurated(
+    [
+      "como-organizar-una-chocolatada-navidena-peruana-para-50-100-y-200-ninos-cantidades-exactas-de-l",
+      "paneton-peruano-casero-de-navidad-con-frutas-confitadas-pasas-borrachas-al-pisco-y-esencia",
+      "arroz-arabe-peruano-de-navidad-con-fideos-cabello-de-angel-coca-cola-pasas-pecanas-y-tocino",
+      "salmuera-humeda-y-seca-para-pavo-navideno-peruano-el-metodo-cientifico-para-que-la-pechuga-nunc",
+      "empanadas-de-boda-de-acobamba-tarma-y-empanadas-dulces-de-maicena",
+      "pan-frances-peruano-de-panaderia-de-barrio-miga-suave-corteza-crocante-y-raya-al-medio",
+    ],
+    6,
+    0
+  );
+
+  const popularPosts = pickCurated(
+    [
+      "receta-de-ceviche",
+      "receta-de-lomo-saltado",
+      "receta-de-aji-de-gallina",
+      "receta-de-arroz-con-pollo",
+      "receta-de-causa-limena",
+      "receta-de-papa-a-la-huancaina",
+      "como-hacer-el-aji-de-polleria-peruano-autentico-con-huacatay-aji-amarillo-leche-mostaza-y-huevo",
+      "receta-peruana-de-inca-kola",
+      "receta-de-ceviche-de-chocho",
+      "receta-de-chorizo-arequipeno",
+      "receta-de-pollo-a-la-brasa",
+      "receta-peruana-de-suspiro-a-la-limena",
+    ],
+    12,
+    10
+  );
 
   const orbit: OrbitItem[] = [
     {
