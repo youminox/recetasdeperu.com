@@ -13,8 +13,18 @@ export default function Footer() {
               Recetas del <span className="text-primary-500">Perú</span> 🇵🇪
             </span>
           </Link>
-          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+          <p className="text-gray-400 text-sm leading-relaxed mb-4">
             Enciclopedia gastronómica del Perú con más de 3,900 recetas paso a paso, rutas de huariques por distritos, menús económicos, chifa, nikkei y equivalencias para peruanos en el mundo.
+          </p>
+          <p className="text-gray-300 text-sm leading-relaxed mb-6">
+            Esta web es Propiedad de{' '}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-accent-400 hover:text-white underline decoration-accent-500/60 underline-offset-2 transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
         </div>
 
